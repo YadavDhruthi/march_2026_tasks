@@ -24,7 +24,7 @@ print("subjects:",subjects)
 
 #4th question
 ''''
-my_list1 = ["cheruvu Althaf",20 ,30, 30, 50, 90]
+my_list1 = ["Yadav Dhruthi",20 ,30, 30, 50, 90]
 my_list2 = ["hayaz",20, 90, 200, 33.9]
 print(my_list1 )
 print(my_list2)
@@ -35,7 +35,7 @@ tuple = (20, 30 ,30, 999)
 print(tuple)
 '''
 '''
-employee_id = {"Althaf",12,23,34}
+employee_id = {"Dhru",12,23,34}
 print(employee_id)
 '''
 """str1 = "app"
@@ -49,7 +49,7 @@ x = 10
 print(x)
 '''
 #6th question
-'''name = "Althaf"
+'''name = "dhru"
 number = 10
 print(name)
 print(number)
